@@ -1,4 +1,4 @@
-// Name: [YOUR NAME HERE]
+// Name: Annie Keller
 // Course: CPST342 - Lab 3
 
 const path = require('path');
