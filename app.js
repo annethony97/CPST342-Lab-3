@@ -99,6 +99,9 @@ app.post('/delete_item', async (req, res, next) => {
 });
 
 // TODO (Lab 3 - Step 4): add your update route(s) here.
+// Update grocery list item
+const updateItem = (itemID, itemName, itemCount) => 
+  run(`UPDATE grocery_items SET item_name = ?, item_count = ? WHERE id = ?`);
 
 /* ---------------------- Error handling ---------------------- */
 
